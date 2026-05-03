@@ -1,0 +1,8 @@
+# Add/merge these into src-tauri/Cargo.toml [dependencies]
+# Keep your existing tauri versions aligned with your project.
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+chrono = "0.4"
+dnp3 = { version = "1.7.0-RC1", features = ["serial"] }

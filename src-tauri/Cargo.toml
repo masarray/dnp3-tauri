@@ -1,0 +1,21 @@
+[package]
+name = "dnp3_tauri_premium_shell"
+version = "0.1.0"
+description = "Premium DNP3 Protocol Tester shell"
+authors = ["Mas Ari"]
+edition = "2021"
+
+[lib]
+name = "dnp3_tauri_premium_shell_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.2.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.5.0", features = [] }
+tauri-plugin-shell = "2.2.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+dnp3 = { version = "1.7.0-RC1" }
